@@ -1,7 +1,7 @@
 script_key="GMaigzoDcMEKuYZppcUotejmJWgiHOpT";
 getgenv().DNS = {
     General = {
-        Notifications = true,
+        Notifications = false,
         FOVMode = "PredictionPoint"
     },
     Silent = {
